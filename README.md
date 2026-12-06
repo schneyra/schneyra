@@ -12,11 +12,11 @@ You should visit my website 👨🏼‍💻  [martinschneider.me](https://martin
 
 ## The latest posts on dertagundich.de
 <!-- DTUI-POST-LIST:START -->
+- [Von einer gemütlichen Woche und einem Schnitzel](https://www.dertagundich.de/2026/12/von-einer-gemutlichen-woche-und-einem-schnitzel)
 - [Von zwei Wochen, ohne es zu merken](https://www.dertagundich.de/2026/11/von-zwei-wochen-ohne-es-zu-merken)
 - [Von einem Leuchtmittel, einem Erste-Hilfe-Kurs und Erkältungssymptomen](https://www.dertagundich.de/2026/11/von-einem-leuchtmittel-einem-erste-hilfe-kurs-und-erkaltungssymptomen)
 - [Shaun das Schaf](https://www.dertagundich.de/2026/11/shaun-das-schaf)
 - [Von einer friedlichen Woche und einem vollen Wochenende](https://www.dertagundich.de/2026/11/von-einer-friedlichen-woche-und-einem-vollen-wochenende)
-- [Von einer arbeitsamen Woche und einem vergnüglichen Wochenende](https://www.dertagundich.de/2026/11/von-einer-arbeitsamen-woche-und-einem-vergnuglichen-wochenende)
 <!-- DTUI-POST-LIST:END -->
 
 (The list of blogposts is generated with the [blog-post-workflow by gautamkrishnar](https://github.com/gautamkrishnar/blog-post-workflow)).
